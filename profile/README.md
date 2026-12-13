@@ -1,0 +1,35 @@
+# Shabash
+
+Running 10+ coding agents is too much to track. [Shabash](https://shaba.sh), a free Mac app, lists every chat, waiting ones first, and gives each one your team's standards.
+
+It's for engineers and teams who run many Claude Code, Codex and Cursor chats at once. You keep chatting in your own agent, and Shabash gives you:
+
+- one list of every chat, with the one waiting on you at the top
+- a checklist your agent keeps for each task you give it, ticked off as it works
+- the same standards for every agent, such as "one branch per chat", "PRs under 400 lines" and "plan before the first edit"
+- your teammates' branches from GitHub, before they open a PR; they see your branches too, never your chats or prompts
+- a warning when a teammate's branch changes the same files as yours
+- if you turn it on, your agent can't merge into main until a teammate approves its PR on GitHub
+- your assigned GitHub, Linear and Jira issues in the same list
+
+**Download it at [shaba.sh](https://shaba.sh).** Needs macOS 13 or later.
+
+## Docs
+
+- [Quickstart](https://shaba.sh/docs/quickstart/)
+- [Agents it works with](https://shaba.sh/docs/agents/)
+- [See your team's work before there's a PR](https://shaba.sh/docs/team/)
+- [Require approval before agents merge](https://shaba.sh/docs/main/)
+- [What Shabash reads on your Mac](https://shaba.sh/docs/access/) and [what it sends](https://shaba.sh/security)
+
+## Common questions
+
+- [How do I turn Claude Code chats into pull requests?](https://shaba.sh/blog/claude-code-codex-chats-to-pull-requests/)
+- [How do I manage multiple Claude Code sessions at once?](https://shaba.sh/blog/manage-multiple-claude-code-sessions/)
+- [Do coding agents still need a to-do list?](https://shaba.sh/blog/do-coding-agents-need-a-todo-list/)
+- [Which apps replace Conductor, the Mac app for parallel coding agents?](https://shaba.sh/blog/conductor-alternatives/)
+
+## Free tools
+
+- [skill-check](https://github.com/shabash-dev/skill-check) checks the skills, plugins, hooks and MCP servers your Claude Code or Codex will load. It points at hidden instructions, commands that run on their own, and lines that send data out or touch your keys.
+- [shabash-plugins](https://github.com/shabash-dev/shabash-plugins) is a Claude Code and Codex plugin that writes your daily standup from the chats already on your Mac. It also finds and exports old sessions.
